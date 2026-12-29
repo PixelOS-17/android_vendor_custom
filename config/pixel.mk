@@ -32,9 +32,9 @@ PRODUCT_PACKAGES += \
     SystemUIGoogle
 
 PRODUCT_PACKAGE_OVERLAYS += \
-    vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro \
-    vendor/unbundled_google/packages/SystemUIGoogle/overlay/no-rro
+    vendor/pixel/system/SettingsGoogle/overlay/no-rro \
+    vendor/pixel/system/SystemUIGoogle/overlay/no-rro
 
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
-    vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro \
-    vendor/unbundled_google/packages/SystemUIGoogle/overlay/no-rro
+    vendor/pixel/system/SettingsGoogle/overlay/no-rro \
+    vendor/pixel/system/SystemUIGoogle/overlay/no-rro
